@@ -7,3 +7,17 @@
     cursor: pointer;
     transition: transform 0.1s;
 }
+
+.body {
+background-color: #FCDEE9
+}
+
+.CALC {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.CALC div {
+}
